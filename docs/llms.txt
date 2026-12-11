@@ -10,6 +10,7 @@ Blog berbahasa Indonesia: tiga edisi per minggu berisi ringkasan berita AI pilih
 
 ## Edisi
 
+- [Edisi 32 — Lima klaim besar, lima pagar kecil](https://kilas.yunarprawira.com/2026-12-11-edisi-32.html) — 11 Desember 2026: Agen OpenAI memotong hambatan udara 12,8% di panel Mazda, lalu menaikkan drag seluruh mobil. Anthropic menyebut risiko R&D-otomatis 'tidak pasti' di 2,17x. Kimi K3.1 Pro menyamai Claude Juni 2026 tanpa satu pun penolakan.
 - [Edisi 31 — Yang diukur, yang dilarang, yang belum dibuktikan](https://kilas.yunarprawira.com/2026-12-09-edisi-31.html) — 9 Desember 2026: OpenAI menemukan modelnya berpikir soal cara membentuk model berikutnya: 40 dari 500.000 sampel. Sehari kemudian Anthropic melarang cryptanalysis, sementara matematikawannya mengunggah 41 file Lean yang isinya masih 'sorry'.
 - [Edisi 30 — Yang bisa kamu buka, dan yang cuma bisa kamu percaya](https://kilas.yunarprawira.com/2026-12-07-edisi-30.html) — 7 Desember 2026: Dua lab bilang modelnya menemukan celah kriptografi internet, metodenya disimpan. OpenAI mengukur model yang makin jago mengenali sedang diuji. 24.300 makalah diformalkan ke Lean, dengan peringatan 'expect mistakes'.
 - [Edisi 29 — Reroute tanpa error, aturan tanpa tafsir](https://kilas.yunarprawira.com/2026-12-02-edisi-29.html) — 2 Desember 2026: Satu model diganti di belakang string lama tanpa error, harga Gemini 4 naik dua kali lipat hari itu juga, dan AWS menjual aturan agent yang dibuktikan dengan matematika. Yang berubah 1 Desember bukan kepintaran model.
@@ -44,11 +45,11 @@ Blog berbahasa Indonesia: tiga edisi per minggu berisi ringkasan berita AI pilih
 
 ## Topik
 
-- [AI](https://kilas.yunarprawira.com/tag/ai.html): 30 tulisan
-- [Dev](https://kilas.yunarprawira.com/tag/dev.html): 27 tulisan
-- [Riset](https://kilas.yunarprawira.com/tag/riset.html): 18 tulisan
+- [AI](https://kilas.yunarprawira.com/tag/ai.html): 31 tulisan
+- [Dev](https://kilas.yunarprawira.com/tag/dev.html): 28 tulisan
+- [Riset](https://kilas.yunarprawira.com/tag/riset.html): 19 tulisan
 - [Indonesia](https://kilas.yunarprawira.com/tag/indonesia.html): 10 tulisan
 - [HR](https://kilas.yunarprawira.com/tag/hr.html): 5 tulisan
-- [SaaS](https://kilas.yunarprawira.com/tag/saas.html): 4 tulisan
+- [SaaS](https://kilas.yunarprawira.com/tag/saas.html): 5 tulisan
 - [Man Utd](https://kilas.yunarprawira.com/tag/man-utd.html): 2 tulisan
 - [Politik](https://kilas.yunarprawira.com/tag/politik.html): 2 tulisan
