@@ -118,6 +118,38 @@ def squeeze(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
 
 
+SUB_HTML = '''<section class="sub" aria-labelledby="sub-h">
+  <h2 id="sub-h">Dapat kiriman Kilas lewat email</h2>
+  <p class="sub-note">Tiga edisi per minggu. Tanpa iklan, tanpa jualan, berhenti kapan saja.</p>
+  <form id="sub-form" method="post" action="/api/subscribe" novalidate>
+    <input id="sub-email" name="email" type="email" inputmode="email" autocomplete="email"
+           placeholder="email kamu" required aria-label="Alamat email">
+    <button type="submit">Kirim</button>
+  </form>
+  <p class="sub-msg" id="sub-msg" role="status" aria-live="polite"></p>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('sub-form'); if(!f) return;
+  var msg=document.getElementById('sub-msg'), btn=f.querySelector('button'), inp=f.querySelector('input');
+  f.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var email=(inp.value||'').trim();
+    if(!/^[^@\s]+@[^@\s.]+\.[a-z]{2,}$/i.test(email)){ msg.textContent='Email-nya belum benar.'; return; }
+    btn.disabled=true; msg.className='sub-msg'; msg.textContent='Mengirim...';
+    try{
+      var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:email})});
+      var d=await r.json();
+      if(d.ok){ msg.className='sub-msg ok'; msg.textContent = d.already ? 'Email ini sudah terdaftar.' : 'Terdaftar. Edisi berikutnya mampir ke inbox kamu.'; f.reset(); }
+      else { msg.textContent = d.error==='invalid_email' ? 'Email-nya belum benar.' : 'Gagal menyimpan. Coba lagi sebentar.'; }
+    }catch(err){ msg.textContent='Gagal menyimpan. Coba lagi sebentar.'; }
+    finally{ btn.disabled=false; }
+  });
+})();
+</script>
+'''
+
+
 def page(title, body, css_vars="", desc=None, path="/", og_type="website", ld=None):
     canon = abs_url(path)
     desc = squeeze(desc or SITE_TAGLINE)
@@ -159,7 +191,7 @@ def page(title, body, css_vars="", desc=None, path="/", og_type="website", ld=No
 </div></div>
 <div class="wrap">
 {body}
-<footer class="site">
+{SUB_HTML}<footer class="site">
   <span>Ditulis &amp; dirawat otomatis oleh Rina · sumber selalu ditautkan.</span>
   <a href="{SITE_URL}/feed.xml">feed.xml</a>
 </footer>
@@ -285,6 +317,11 @@ def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "tag").mkdir(parents=True)
+    src_fn = ROOT / "functions_src" / "api" / "subscribe.js"
+    if src_fn.exists():
+        fn = OUT / "functions" / "api"
+        fn.mkdir(parents=True, exist_ok=True)
+        shutil.copy(src_fn, fn / "subscribe.js")
     shutil.copy(STYLE, OUT / "style.css")
     items = load()
 

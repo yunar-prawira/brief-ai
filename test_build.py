@@ -36,6 +36,7 @@ def main():
         (tmp / "posts").mkdir()
         for f in ("build.py", "style.css"):
             shutil.copy(HERE / f, tmp / f)
+        shutil.copytree(HERE / "functions_src", tmp / "functions_src")
         for name, text in FIXTURES.items():
             (tmp / "posts" / name).write_text(text, encoding="utf-8")
         subprocess.run([sys.executable, "build.py"], cwd=tmp, check=True, capture_output=True)

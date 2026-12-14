@@ -168,6 +168,35 @@ function yabToggle(){var d=document.documentElement;
 <h3>Edisi 01 — AI makin cepat, tapi makin susah dipercaya</h3>
 <p>Laporan AI Index 2026 dari Stanford baru keluar, dan bulan ini ada belasan model baru rilis. Ini ringkasan yang menurutku paling penting buat kamu baca.</p>
 </a></div>
+<section class="sub" aria-labelledby="sub-h">
+  <h2 id="sub-h">Dapat kiriman Kilas lewat email</h2>
+  <p class="sub-note">Tiga edisi per minggu. Tanpa iklan, tanpa jualan, berhenti kapan saja.</p>
+  <form id="sub-form" method="post" action="/api/subscribe" novalidate>
+    <input id="sub-email" name="email" type="email" inputmode="email" autocomplete="email"
+           placeholder="email kamu" required aria-label="Alamat email">
+    <button type="submit">Kirim</button>
+  </form>
+  <p class="sub-msg" id="sub-msg" role="status" aria-live="polite"></p>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('sub-form'); if(!f) return;
+  var msg=document.getElementById('sub-msg'), btn=f.querySelector('button'), inp=f.querySelector('input');
+  f.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var email=(inp.value||'').trim();
+    if(!/^[^@\s]+@[^@\s.]+\.[a-z]{2,}$/i.test(email)){ msg.textContent='Email-nya belum benar.'; return; }
+    btn.disabled=true; msg.className='sub-msg'; msg.textContent='Mengirim...';
+    try{
+      var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:email})});
+      var d=await r.json();
+      if(d.ok){ msg.className='sub-msg ok'; msg.textContent = d.already ? 'Email ini sudah terdaftar.' : 'Terdaftar. Edisi berikutnya mampir ke inbox kamu.'; f.reset(); }
+      else { msg.textContent = d.error==='invalid_email' ? 'Email-nya belum benar.' : 'Gagal menyimpan. Coba lagi sebentar.'; }
+    }catch(err){ msg.textContent='Gagal menyimpan. Coba lagi sebentar.'; }
+    finally{ btn.disabled=false; }
+  });
+})();
+</script>
 <footer class="site">
   <span>Ditulis &amp; dirawat otomatis oleh Rina · sumber selalu ditautkan.</span>
   <a href="https://kilas.yunarprawira.com/feed.xml">feed.xml</a>

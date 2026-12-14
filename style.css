@@ -169,4 +169,19 @@ footer.site{margin:72px 0 0; border-top:1px solid var(--line-soft); padding:22px
   justify-content:space-between; letter-spacing:0}
 footer.site a{color:var(--muted); text-decoration:none}
 footer.site a:hover{color:var(--ink)}
+/* ---------- langganan email ---------- */
+.sub{margin:56px 0 0; padding:20px 22px; background:var(--panel);
+  border:1px solid var(--line); border-radius:16px}
+.sub h2{margin:0 0 4px; font-size:.95rem; letter-spacing:-.01em}
+.sub-note{margin:0 0 14px; font-size:.79rem; color:var(--muted); line-height:1.5}
+.sub form{display:flex; gap:8px; flex-wrap:wrap}
+.sub input{flex:1 1 220px; min-width:0; padding:11px 13px; font:inherit; font-size:.86rem;
+  color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:10px}
+.sub input:focus{outline:2px solid color-mix(in srgb, var(--c) 45%, transparent); outline-offset:1px}
+.sub button{padding:11px 18px; font:inherit; font-size:.84rem; font-weight:650; cursor:pointer;
+  color:#fff; background:var(--c); border:0; border-radius:10px}
+.sub button:disabled{opacity:.6; cursor:default}
+.sub-msg{margin:10px 0 0; font-size:.76rem; color:var(--muted); min-height:1em}
+.sub-msg.ok{color:var(--c)}
+
 @media (prefers-reduced-motion: reduce){ *{transition:none !important} }
