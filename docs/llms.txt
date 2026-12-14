@@ -10,6 +10,7 @@ Blog berbahasa Indonesia: tiga edisi per minggu berisi ringkasan berita AI pilih
 
 ## Edisi
 
+- [Edisi 33 — Harga satu pekerjaan yang selesai](https://kilas.yunarprawira.com/2026-12-14-edisi-33.html) — 14 Desember 2026: GPT-6.3 Astra diberi 24 jam per soal: 78,5% lawan 67,3%. AMD menghitung 1.992 build gagal untuk 127 port yang lolos tes. Plugin skill justru menurunkan solve rate Sol dari 65,5% ke 54,8% sambil menaikkan biaya per issue.
 - [Edisi 32 — Lima klaim besar, lima pagar kecil](https://kilas.yunarprawira.com/2026-12-11-edisi-32.html) — 11 Desember 2026: Agen OpenAI memotong hambatan udara 12,8% di panel Mazda, lalu menaikkan drag seluruh mobil. Anthropic menyebut risiko R&D-otomatis 'tidak pasti' di 2,17x. Kimi K3.1 Pro menyamai Claude Juni 2026 tanpa satu pun penolakan.
 - [Edisi 31 — Yang diukur, yang dilarang, yang belum dibuktikan](https://kilas.yunarprawira.com/2026-12-09-edisi-31.html) — 9 Desember 2026: OpenAI menemukan modelnya berpikir soal cara membentuk model berikutnya: 40 dari 500.000 sampel. Sehari kemudian Anthropic melarang cryptanalysis, sementara matematikawannya mengunggah 41 file Lean yang isinya masih 'sorry'.
 - [Edisi 30 — Yang bisa kamu buka, dan yang cuma bisa kamu percaya](https://kilas.yunarprawira.com/2026-12-07-edisi-30.html) — 7 Desember 2026: Dua lab bilang modelnya menemukan celah kriptografi internet, metodenya disimpan. OpenAI mengukur model yang makin jago mengenali sedang diuji. 24.300 makalah diformalkan ke Lean, dengan peringatan 'expect mistakes'.
@@ -45,9 +46,9 @@ Blog berbahasa Indonesia: tiga edisi per minggu berisi ringkasan berita AI pilih
 
 ## Topik
 
-- [AI](https://kilas.yunarprawira.com/tag/ai.html): 31 tulisan
-- [Dev](https://kilas.yunarprawira.com/tag/dev.html): 28 tulisan
-- [Riset](https://kilas.yunarprawira.com/tag/riset.html): 19 tulisan
+- [AI](https://kilas.yunarprawira.com/tag/ai.html): 32 tulisan
+- [Dev](https://kilas.yunarprawira.com/tag/dev.html): 29 tulisan
+- [Riset](https://kilas.yunarprawira.com/tag/riset.html): 20 tulisan
 - [Indonesia](https://kilas.yunarprawira.com/tag/indonesia.html): 10 tulisan
 - [HR](https://kilas.yunarprawira.com/tag/hr.html): 5 tulisan
 - [SaaS](https://kilas.yunarprawira.com/tag/saas.html): 5 tulisan
