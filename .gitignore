@@ -11,3 +11,4 @@ node_modules/
 notes-tmp/
 log/ui-proof/
 .wrangler/
+functions/

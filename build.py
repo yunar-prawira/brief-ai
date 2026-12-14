@@ -317,9 +317,11 @@ def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "tag").mkdir(parents=True)
+    # Cloudflare Pages membaca ./functions relatif ke cwd saat "wrangler pages deploy docs"
+    # (bukan docs/functions — kalau ditaruh di docs, isinya malah tersaji sebagai file statis).
     src_fn = ROOT / "functions_src" / "api" / "subscribe.js"
     if src_fn.exists():
-        fn = OUT / "functions" / "api"
+        fn = ROOT / "functions" / "api"
         fn.mkdir(parents=True, exist_ok=True)
         shutil.copy(src_fn, fn / "subscribe.js")
     shutil.copy(STYLE, OUT / "style.css")
