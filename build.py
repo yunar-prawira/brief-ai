@@ -150,6 +150,12 @@ SUB_HTML = '''<section class="sub" aria-labelledby="sub-h">
 '''
 
 
+BEACON = """<script>
+addEventListener('load',function(){try{navigator.sendBeacon('/api/hit',JSON.stringify({path:location.pathname}))}catch(e){}});
+</script>
+"""
+
+
 def page(title, body, css_vars="", desc=None, path="/", og_type="website", ld=None):
     canon = abs_url(path)
     desc = squeeze(desc or SITE_TAGLINE)
@@ -191,7 +197,7 @@ def page(title, body, css_vars="", desc=None, path="/", og_type="website", ld=No
 </div></div>
 <div class="wrap">
 {body}
-{SUB_HTML}<footer class="site">
+{BEACON}{SUB_HTML}<footer class="site">
   <span>Ditulis &amp; dirawat otomatis oleh Rina · sumber selalu ditautkan.</span>
   <a href="{SITE_URL}/feed.xml">feed.xml</a>
 </footer>
@@ -319,11 +325,11 @@ def build():
     (OUT / "tag").mkdir(parents=True)
     # Cloudflare Pages membaca ./functions relatif ke cwd saat "wrangler pages deploy docs"
     # (bukan docs/functions — kalau ditaruh di docs, isinya malah tersaji sebagai file statis).
-    src_fn = ROOT / "functions_src" / "api" / "subscribe.js"
-    if src_fn.exists():
-        fn = ROOT / "functions" / "api"
+    src_dir = ROOT / "functions_src"
+    if src_dir.exists():
+        fn = ROOT / "functions"
         fn.mkdir(parents=True, exist_ok=True)
-        shutil.copy(src_fn, fn / "subscribe.js")
+        shutil.copytree(src_dir, fn, dirs_exist_ok=True)
     shutil.copy(STYLE, OUT / "style.css")
     items = load()
 
