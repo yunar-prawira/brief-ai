@@ -41,6 +41,22 @@ Tag lain tetap jalan pakai warna default.
    Setiap klaim angka wajib ada tautan sumbernya. Akhiri dengan satu bagian
    "kenapa ini penting buatmu" atau "benang merahnya".
 
+## Catatan (tulisan non-edisi)
+
+Selain edisi, `posts/` boleh memuat tulisan panjang tanpa field `edisi` — rubriknya
+disebut **Catatan**. Nama file: `posts/YYYY-MM-DD-catatan-<slug>.md`, `tag` wajib ada
+(biasanya `HR` atau `SaaS`), `ringkas` tetap satu paragraf pendek.
+
+Bedanya dengan edisi:
+
+- Bukan ringkasan berita, jadi tidak wajib 3 item berita AI. Ini esai/panduan yang
+  berdiri sendiri, 800–1.200 kata, dengan satu daftar yang bisa langsung dipakai pembaca.
+- Tidak masuk penomoran edisi dan tidak mengubah ritme tiga edisi per minggu.
+- Aturan yang tetap berlaku: tanpa nama vendor/klien, tanpa angka yang tidak bisa
+  ditunjukkan sumbernya, dan tetap sudut pandang "aku" ke "kamu".
+- Catatan dipakai untuk memindahkan isi yang terlalu personal untuk edisi tapi terlalu
+  berguna untuk cuma jadi pos media sosial.
+
 ## Publish
 
 ```bash
