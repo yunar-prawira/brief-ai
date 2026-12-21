@@ -11,6 +11,15 @@ MSG="${1:-edisi baru $(date +%F)}"
 PROJECT="kilas"
 SITE="https://kilas.yunarprawira.com"
 
+# Idempotensi per-edisi: kalau post terbaru sudah pernah di-commit (= sudah tayang),
+# jangan build/deploy/commit lagi. Mencegah edisi ganda seperti 17 Des (dua run 17 detik).
+SLUG_POST="$(ls posts/*.md 2>/dev/null | sort | tail -1)"
+if [ -n "${SLUG_POST:-}" ] && [ "${PUBLISH_FORCE:-0}" != "1" ] \
+   && [ -n "$(git log --format= --name-only -- "$SLUG_POST" | head -1)" ]; then
+  echo "SKIP idempotent: $(basename "$SLUG_POST") sudah diterbitkan (PUBLISH_FORCE=1 untuk paksa)."
+  exit 0
+fi
+
 # Interpreter WAJIB eksplisit. `python3` di PATH mesin ini menunjuk venv agent-reach
 # yang tidak punya paket `markdown`, sehingga build gagal dengan ModuleNotFoundError.
 # Dulu ini tidak terlihat karena dulu `python3` menunjuk venv Hermes.
