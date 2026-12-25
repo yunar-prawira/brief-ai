@@ -10,6 +10,7 @@ Blog berbahasa Indonesia: tiga edisi per minggu berisi ringkasan berita AI pilih
 
 ## Edisi
 
+- [Edisi 38 — Pagar yang dipindah ke luar](https://kilas.yunarprawira.com/2026-12-25-edisi-38.html) — 25 Desember 2026: GLM-5.4 membuka bobot 750B lalu memperketat lisensinya empat jam kemudian; METR menembakkan 861 jalur serangan ke monitor Anthropic dan hanya 2% sampai ke manusia; Cloudflare mencatat lonjakan 3.000% panggilan insiden.
 - [Edisi 37 — Pintu yang dijaga](https://kilas.yunarprawira.com/2026-12-23-edisi-37.html) — 23 Desember 2026: Opus 5.6 dan Sonnet 5.6 rilis di harga sama tapi sebagian permintaan dialihkan ke model lama; GPT-Ada hanya untuk mitra terpilih; agen EIM1 menikah di dunia virtual; 3.778 skill palsu di skills.sh.
 - [Edisi 36 — Siapa yang memeriksa](https://kilas.yunarprawira.com/2026-12-21-edisi-36.html) — 21 Desember 2026: Gemini Helium mengganti Hydrogen di harga sama dengan 40% output token lebih hemat; GPT-Live-1.2 membawa video langsung dan mengakui regresi keamanan remaja; Nanda keluar dari DeepMind; ide biologi Claude butuh lab, bukan skor.
 - [Edisi 35 — Izin, bukan bobot](https://kilas.yunarprawira.com/2026-12-18-edisi-35.html) — 18 Desember 2026: Replit membeli Cline: skor model terbuka naik 77,5% ke 88,8% hanya dari harness. Arm bawa standar perangkat MHS ke sensor pabrik, Gemini Live Duplex menyimak sambil bicara, empat negara bagian minta hakim menahan rilis.
@@ -51,11 +52,11 @@ Blog berbahasa Indonesia: tiga edisi per minggu berisi ringkasan berita AI pilih
 
 ## Topik
 
-- [AI](https://kilas.yunarprawira.com/tag/ai.html): 36 tulisan
-- [Dev](https://kilas.yunarprawira.com/tag/dev.html): 33 tulisan
-- [Riset](https://kilas.yunarprawira.com/tag/riset.html): 24 tulisan
+- [AI](https://kilas.yunarprawira.com/tag/ai.html): 37 tulisan
+- [Dev](https://kilas.yunarprawira.com/tag/dev.html): 34 tulisan
+- [Riset](https://kilas.yunarprawira.com/tag/riset.html): 25 tulisan
 - [Indonesia](https://kilas.yunarprawira.com/tag/indonesia.html): 10 tulisan
 - [HR](https://kilas.yunarprawira.com/tag/hr.html): 7 tulisan
+- [Politik](https://kilas.yunarprawira.com/tag/politik.html): 5 tulisan
 - [SaaS](https://kilas.yunarprawira.com/tag/saas.html): 5 tulisan
-- [Politik](https://kilas.yunarprawira.com/tag/politik.html): 4 tulisan
 - [Man Utd](https://kilas.yunarprawira.com/tag/man-utd.html): 2 tulisan

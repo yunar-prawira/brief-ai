@@ -336,6 +336,17 @@
   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
   "https://www.anthropic.com/news/updating-claudes-constitution",
   "https://www.anthropic.com/constitution",
-  "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
+  "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+  "https://huggingface.co/zai-org/GLM-5.4",
+  "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+  "https://z.ai/blog/glm-5.4",
+  "https://iamag.it/en/news/glm-5-4-open-weights-hugging-face-license-requirements",
+  "https://aibriefingdaily.com/news/zai-glm-5-4-open-weights-license-1-billion",
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+  "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
  ]
 }
